@@ -1,0 +1,39 @@
+# Pesos de modelos (archivos grandes)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.pkl
+*.joblib
+
+# Directorios de modelos descargados
+modelo_local/
+models/
+checkpoints/
+
+# Índices FAISS
+faiss_index/
+*.faiss
+
+# Datos MNIST y datasets
+mnist_data/
+*.idx3-ubyte
+*.idx1-ubyte
+*.gz
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+env/
+
+# macOS
+.DS_Store
